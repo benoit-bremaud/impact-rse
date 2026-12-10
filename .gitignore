@@ -1,0 +1,12 @@
+# Course material is third-party content
+*.pdf
+*.zip
+
+# Local secrets and environment
+.env
+.env.*
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+.vscode/

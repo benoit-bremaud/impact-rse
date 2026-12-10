@@ -1,0 +1,25 @@
+# CLAUDE.md
+
+Rules for AI-assisted work in this folder. The global rules (`~/.claude/CLAUDE.md`) apply; this file
+only adds what is specific to the project.
+
+## Project
+
+Working folder for the Ynov M2 course "Impact & RSE" (Moodle course id 86887). It holds notes, a
+course map and a log — no application code.
+
+Language: course content = fr
+
+- Course content documents (`docs/course-map.md` and any future course notes) are in French.
+- `README.md`, `CLAUDE.md`, `PROJECT_LOG.md`, commits, branches and PR/issue text stay in English.
+
+## Rules
+
+- Do not commit course PDFs, SCORM archives or Moodle credentials (git-ignored).
+- Course text belongs to Ynov: notes are paraphrased in the owner's own words, never copied.
+- Every figure taken from a capsule is a course claim until checked at its primary source; say which.
+- Global skills `rse-transition` and `moodle-scorm-capsule` live in `~/.claude` (agents-skills
+  repository): never edit them from here, send a brief to an agents-skills chat instead.
+- Moodle SCORM quirks (missing "Entrer" button, `player.php` workaround, wrong quiz key): see
+  `PROJECT_LOG.md`, entry 2026-12-10.
+- Add an entry to `PROJECT_LOG.md` after every meaningful step.
