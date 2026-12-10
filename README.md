@@ -1,13 +1,16 @@
 # Impact & RSE M2
 
-Personal working folder for the Ynov M2 course "Impact & RSE" (corporate social responsibility and
-ecological transition), followed on Moodle.
+Personal working folder for the Ynov M2 course "Impact & RSE" (RSE = *responsabilité sociétale des
+entreprises*, corporate social responsibility, and ecological transition), followed on Moodle.
 
-## Course
+Course id, capsule list, `cmid` values and completion status: [`docs/course-map.md`](docs/course-map.md).
 
-- Platform: Moodle, course id 86887 — <https://moodle.learn.ynov.com/course/view.php?id=86887>
-- Format: 11 SCORM/Rise capsules (2 introductory, 9 thematic)
-- Progress: all 11 capsules completed on 2026-12-10
+## Terms
+
+- **Capsule**: one e-learning module of the course, packaged as SCORM (a standard format for
+  e-learning packages) and built with Articulate Rise.
+- **`cmid`**: the Moodle course-module id of a capsule, used in its `view.php?id=<cmid>` URL.
+- **QA**: quality assurance — here, checking that each capsule plays and registers as completed.
 
 ## Contents
 
@@ -20,5 +23,10 @@ ecological transition), followed on Moodle.
 ## Not in this repository
 
 - Course PDFs and SCORM archives (third-party content, git-ignored).
-- Global skills `rse-transition` and `moodle-scorm-capsule` — they live in the agents-skills repository
-  (planned, not yet merged).
+- Global skills `rse-transition` and `moodle-scorm-capsule`: planned, not yet merged (status in the
+  course map).
+
+## License
+
+No license: all rights reserved. Course content belongs to Ynov; the notes here are personal study
+material.
