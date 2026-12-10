@@ -19,11 +19,12 @@ Chronological record of what was done and found. Newest entry last.
    1. fetch `view.php?id=<cmid>` and extract the `sco` and `scorm` ids from the page;
    2. open `player.php?a=<scorm>&currentorg=articulate_rise&scoid=<sco>&display=popup&mode=normal`.
 
-   Not re-tested since: `player.php?id=<cmid>` may make step 1 unnecessary, and
+   Untested: `player.php?id=<cmid>` may make step 1 unnecessary, and
    `currentorg=articulate_rise` may not hold for every package.
 
 ### Follow-ups
 
+- Note the full title of capsule 5 ("La gouvernance…") from Moodle.
 - Record the disputed quiz pair (without copying quiz text) and the primary source.
 - Test whether `player.php?id=<cmid>` opens the capsule directly; simplify the workaround if so.
 - Global skills `rse-transition` and `moodle-scorm-capsule` are planned in agents-skills (not merged

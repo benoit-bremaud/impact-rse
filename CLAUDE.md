@@ -15,7 +15,8 @@ Language: course content = fr
 
 ## Rules
 
-- Do not commit course PDFs, SCORM archives or Moodle credentials (git-ignored).
+- Do not commit course PDFs, SCORM archives or Moodle credentials (git-ignored). Unpack SCORM
+  packages only under `scorm/`.
 - Course text belongs to Ynov: notes are paraphrased in the owner's own words, never copied.
 - Every figure taken from a capsule is a course claim until checked at its primary source; say which.
 - Global skills `rse-transition` and `moodle-scorm-capsule` belong to the owner's agents-skills

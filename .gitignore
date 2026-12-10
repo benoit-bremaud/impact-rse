@@ -11,11 +11,19 @@
 Thumbs.db
 .vscode/
 
-# Authenticated Moodle session artefacts and unpacked third-party SCORM packages
+# Authenticated Moodle session artefacts
 *.har
-cookies*.txt
+*cookies*
+!*cookies*.md
+storage-state*.json
+.auth/
+
+# Unpacked third-party SCORM packages: unpack only under scorm/
+scorm/
 imsmanifest.xml
 scormcontent/
+scormdriver/
+*.xsd
 
 # Personal agent overrides
 CLAUDE.local.md

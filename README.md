@@ -1,7 +1,7 @@
 # Impact & RSE M2
 
-Personal working folder for the Ynov M2 course "Impact & RSE" (RSE = *responsabilité sociétale des
-entreprises*, corporate social responsibility, and ecological transition), followed on Moodle.
+Personal working folder for the Ynov M2 course "Impact & RSE" on corporate social responsibility
+(RSE: *responsabilité sociétale des entreprises*) and the ecological transition, followed on Moodle.
 
 Course id, capsule list, `cmid` values and completion status: [`docs/course-map.md`](docs/course-map.md).
 
@@ -23,8 +23,7 @@ Course id, capsule list, `cmid` values and completion status: [`docs/course-map.
 ## Not in this repository
 
 - Course PDFs and SCORM archives (third-party content, git-ignored).
-- Global skills `rse-transition` and `moodle-scorm-capsule`: planned, not yet merged (status in the
-  course map).
+- Global skills `rse-transition` and `moodle-scorm-capsule` (status in the course map).
 
 ## License
 
