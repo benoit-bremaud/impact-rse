@@ -10,3 +10,13 @@
 .DS_Store
 Thumbs.db
 .vscode/
+
+# Authenticated Moodle session artefacts and unpacked third-party SCORM packages
+*.har
+cookies*.txt
+imsmanifest.xml
+scormcontent/
+
+# Personal agent overrides
+CLAUDE.local.md
+.claude/settings.local.json

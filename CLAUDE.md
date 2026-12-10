@@ -18,8 +18,9 @@ Language: course content = fr
 - Do not commit course PDFs, SCORM archives or Moodle credentials (git-ignored).
 - Course text belongs to Ynov: notes are paraphrased in the owner's own words, never copied.
 - Every figure taken from a capsule is a course claim until checked at its primary source; say which.
-- Global skills `rse-transition` and `moodle-scorm-capsule` live in `~/.claude` (agents-skills
-  repository): never edit them from here, send a brief to an agents-skills chat instead.
+- Global skills `rse-transition` and `moodle-scorm-capsule` belong to the agents-skills repository
+  (status in `docs/course-map.md`): never edit them from here, send a brief to an agents-skills chat
+  instead.
 - Moodle SCORM quirks (missing "Entrer" button, `player.php` workaround, wrong quiz key): see
   `PROJECT_LOG.md`, entry 2026-12-10.
 - Add an entry to `PROJECT_LOG.md` after every meaningful step.
