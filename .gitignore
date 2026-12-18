@@ -1,0 +1,30 @@
+# Course material is third-party content
+*.pdf
+*.zip
+
+# Local secrets and environment
+.env
+.env.*
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Authenticated Moodle session artefacts
+*.har
+*cookies*
+!*cookies*.md
+storage-state*.json
+.auth/
+
+# Unpacked third-party SCORM packages: unpack only under scorm/
+scorm/
+imsmanifest.xml
+scormcontent/
+scormdriver/
+*.xsd
+
+# Personal agent overrides
+CLAUDE.local.md
+.claude/settings.local.json
