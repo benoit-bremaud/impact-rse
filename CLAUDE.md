@@ -20,8 +20,9 @@ Language: course content = fr
 - Course text belongs to Ynov: notes are paraphrased in the owner's own words, never copied.
 - Every figure taken from a capsule is a course claim until checked at its primary source; say which.
 - Global skills `rse-transition` and `moodle-scorm-capsule` belong to the owner's agents-skills
-  repository (status in `docs/course-map.md`): never edit them from here, send a brief to a session
+  repository (merged; status in `docs/course-map.md`): never edit them from here, send a brief to a session
   working in that repository instead.
 - Moodle SCORM quirks (missing "Entrer" button, `player.php` workaround, disputed quiz answer): see
   `PROJECT_LOG.md`, entry 2026-12-10.
+- Start a session by reading the latest entry of `PROJECT_LOG.md`: it lists what is done and what remains.
 - Add an entry to `PROJECT_LOG.md` after every meaningful step.

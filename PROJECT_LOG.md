@@ -24,8 +24,25 @@ Chronological record of what was done and found. Newest entry last.
 
 ### Follow-ups
 
-- Note the full title of capsule 5 ("La gouvernance…") from Moodle.
-- Record the disputed quiz pair (without copying quiz text) and the primary source.
-- Test whether `player.php?id=<cmid>` opens the capsule directly; simplify the workaround if so.
-- Global skills `rse-transition` and `moodle-scorm-capsule` are planned in agents-skills (not merged
-  yet); update `docs/course-map.md` once they are.
+Superseded by the open list in the 2026-12-18 entry.
+
+## 2026-12-18 — Setup merged, skills merged, next steps
+
+Done:
+
+- PR #2 (project readme, rules, log and course map) merged into `main` (`1a1df1c`), without a local
+  gate (docs-only repository, owner waiver). `main` is the default branch.
+- Global skills merged in the agents-skills repository: `moodle-scorm-capsule` (PR 651, `357c7c5`)
+  and `rse-transition` (PR 652, `e85a53d`). Both gates were green and attested.
+- Course content reached 11/11 capsules; no quiz is left to play. Quizzes were played as an
+  authorised QA run, with the correct answers, and no score was targeted.
+
+Open (nothing is blocked; the owner paused all Ynov work on the weekend of 2026-12-12):
+
+1. Note the full title of capsule 5 ("La gouvernance…") from Moodle and fix `docs/course-map.md`.
+2. Record the disputed quiz pair of capsule 7 (without copying quiz text) and its primary source.
+3. Test whether `player.php?id=<cmid>` opens a capsule directly; simplify the workaround if so
+   (then update the `moodle-scorm-capsule` skill by brief to an agents-skills session).
+4. Optional: tell Ynov about the wrong quiz key and the missing "Entrer" button (draft not written).
+5. Check the three TASK activities of the Moodle course, which were still unchecked.
+6. Optional: check every `[C]` figure of the `rse-transition` skill at its primary source.

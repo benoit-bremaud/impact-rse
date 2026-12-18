@@ -12,6 +12,11 @@ Course id, capsule list, `cmid` values and completion status: [`docs/course-map.
 - **`cmid`**: the Moodle course-module id of a capsule, used in its `view.php?id=<cmid>` URL.
 - **QA**: quality assurance — here, checking that each capsule plays and registers as completed.
 
+## Status
+
+All 11 capsules are completed; the setup and the two global skills are merged. What was done and
+what remains: latest entry of [`PROJECT_LOG.md`](PROJECT_LOG.md).
+
 ## Contents
 
 | Path | Purpose |
@@ -23,7 +28,7 @@ Course id, capsule list, `cmid` values and completion status: [`docs/course-map.
 ## Not in this repository
 
 - Course PDFs and SCORM archives (third-party content, git-ignored).
-- Global skills `rse-transition` and `moodle-scorm-capsule` (status in the course map).
+- Global skills `rse-transition` and `moodle-scorm-capsule` (they live in the agents-skills repository; status in the course map).
 
 ## License
 

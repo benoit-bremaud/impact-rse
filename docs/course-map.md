@@ -28,7 +28,7 @@ Lien d'une capsule : `https://moodle.learn.ynov.com/mod/scorm/view.php?id=<cmid>
 
 ## Skills globaux associés
 
-Prévus, pas encore fusionnés (dépôt agents-skills) :
+Fusionnés dans le dépôt agents-skills le 2026-12-18 :
 
-- `rse-transition` — notions, leviers et repères de la transition RSE.
-- `moodle-scorm-capsule` — jouer et vérifier des capsules SCORM/Rise sur Moodle.
+- `rse-transition` (PR 652) — notions, leviers et repères de la transition RSE.
+- `moodle-scorm-capsule` (PR 651) — jouer et vérifier des capsules SCORM/Rise sur Moodle.
