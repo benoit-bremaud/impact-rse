@@ -41,8 +41,8 @@ Open (nothing is blocked; the owner paused all Ynov work on the weekend of 2026-
 
 1. ~~Note the full title of capsule 5~~ — done 2026-12-21, see the entry below.
 2. ~~Record the disputed quiz pair of capsule 7~~ — done 2026-12-21, see the entry below.
-3. Test whether `player.php?id=<cmid>` opens a capsule directly; simplify the workaround if so
-   (then update the `moodle-scorm-capsule` skill by brief to an agents-skills session).
+3. ~~Test whether `player.php?id=<cmid>` opens a capsule directly~~ — done 2026-12-21: it does not,
+   see the last entry.
 4. Optional: tell Ynov about the wrong quiz key and the missing "Entrer" button (draft not written).
 5. Check the three TASK activities of the Moodle course, which were still unchecked.
 6. Optional: check every `[C]` figure of the `rse-transition` skill at its primary source.
@@ -84,3 +84,19 @@ opened in full):
 Weakest link: Michelin. Before quoting the pair to Ynov, check the current Michelin position.
 
 Still open: follow-ups 3 to 6 of the 2026-12-18 entry.
+
+## 2026-12-21 — `player.php?id=<cmid>` does not open a capsule
+
+Follow-up 3 of the 2026-12-18 entry is done.
+
+- Test: `player.php?id=466158&mode=browse&display=popup` (capsule 10, already completed).
+- Result: Moodle shows « A required parameter (scoid) was missing ». `scoid` is mandatory, so the
+  2026-12-10 workaround stays as written: read the `sco` and `scorm` ids from `view.php?id=<cmid>`
+  first.
+- Caveat: the error page header showed « Log in », so the browser session may have expired. The
+  parameter check should run before the login check, so the result should hold; not verified while
+  logged in.
+- The `moodle-scorm-capsule` skill already describes the working workaround. Optional: a brief to an
+  agents-skills session to add « `player.php?id=<cmid>` fails, `scoid` is required ».
+
+Still open: follow-ups 4 to 6 of the 2026-12-18 entry.
