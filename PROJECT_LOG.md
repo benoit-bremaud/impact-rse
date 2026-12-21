@@ -44,7 +44,7 @@ Open (nothing is blocked; the owner paused all Ynov work on the weekend of 2026-
 3. ~~Test whether `player.php?id=<cmid>` opens a capsule directly~~ — done 2026-12-21: it does not,
    see the last entry.
 4. Optional: tell Ynov about the wrong quiz key and the missing "Entrer" button (draft not written).
-5. Check the three TASK activities of the Moodle course, which were still unchecked.
+5. ~~Check the three TASK activities of the Moodle course~~ — done 2026-12-21, see the last entry.
 6. Optional: check every `[C]` figure of the `rse-transition` skill at its primary source.
 
 ## 2026-12-21 — Full title of capsule 5
@@ -100,3 +100,22 @@ Follow-up 3 of the 2026-12-18 entry is done.
   agents-skills session to add « `player.php?id=<cmid>` fails, `scoid` is required ».
 
 Still open: follow-ups 4 to 6 of the 2026-12-18 entry.
+
+## 2026-12-21 — TASK activities of the course page
+
+Follow-up 5 of the 2026-12-18 entry is done (read-only check of the course page, nothing played or
+submitted; the owner logged in again by hand first).
+
+- The course page has **no activity named "TASK" that must be done**. The TASK items are:
+  1. a text label « Passage de TASK » saying the information will arrive by email;
+  2. an optional SCORM, "Introduction à TASK" (cmid 466170), described as a way to review how TASK
+     works;
+  3. its sub-section wrapper (module 466149), which links to the same SCORM.
+  That is probably the "three TASK activities" of the earlier note: one real item, three entries.
+- Also optional: SCORM "Introduction à Impact & RSE" (cmid 466169), a recap of the B3-M2 path.
+- Neither optional SCORM shows a completion status, and the course label says only the 11 capsules
+  and their quizzes are mandatory (all « Terminé »).
+- Not done: opening the two optional SCORMs. Nothing requires it.
+- Open question for the owner: the TASK exam details come by email; none is recorded here.
+
+Still open: follow-ups 4 and 6 of the 2026-12-18 entry.
