@@ -11,7 +11,7 @@ Lien d'une capsule : `https://moodle.learn.ynov.com/mod/scorm/view.php?id=<cmid>
 | 2 | Test de positionnement | 467151 | Terminé |
 | 3 | Leviers d'action | 466151 | Terminé |
 | 4 | De la réaction à l'anticipation | 466152 | Terminé |
-| 5 | La gouvernance… (titre abrégé, titre complet à relever sur Moodle) | 466153 | Terminé |
+| 5 | La gouvernance à l'épreuve des crises systémiques | 466153 | Terminé |
 | 6 | Repenser les modèles économiques | 466154 | Terminé |
 | 7 | La microéconomie comme levier de changement | 466155 | Terminé |
 | 8 | La science comme boussole | 466156 | Terminé |

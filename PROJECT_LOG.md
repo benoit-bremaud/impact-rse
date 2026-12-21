@@ -39,10 +39,18 @@ Done:
 
 Open (nothing is blocked; the owner paused all Ynov work on the weekend of 2026-12-12):
 
-1. Note the full title of capsule 5 ("La gouvernance…") from Moodle and fix `docs/course-map.md`.
+1. ~~Note the full title of capsule 5~~ — done 2026-12-21, see the entry below.
 2. Record the disputed quiz pair of capsule 7 (without copying quiz text) and its primary source.
 3. Test whether `player.php?id=<cmid>` opens a capsule directly; simplify the workaround if so
    (then update the `moodle-scorm-capsule` skill by brief to an agents-skills session).
 4. Optional: tell Ynov about the wrong quiz key and the missing "Entrer" button (draft not written).
 5. Check the three TASK activities of the Moodle course, which were still unchecked.
 6. Optional: check every `[C]` figure of the `rse-transition` skill at its primary source.
+
+## 2026-12-21 — Full title of capsule 5
+
+- Follow-up 1 of the 2026-12-18 entry is done: capsule 5 (cmid 466153) is titled "La gouvernance à
+  l'épreuve des crises systémiques" on Moodle; `docs/course-map.md` is corrected.
+- The Moodle session had expired (redirect to `sso.ynov.com`); the owner logged in again by hand.
+
+Still open: follow-ups 2 to 6 of the 2026-12-18 entry.
