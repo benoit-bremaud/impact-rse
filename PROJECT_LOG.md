@@ -40,7 +40,7 @@ Done:
 Open (nothing is blocked; the owner paused all Ynov work on the weekend of 2026-12-12):
 
 1. ~~Note the full title of capsule 5~~ — done 2026-12-21, see the entry below.
-2. Record the disputed quiz pair of capsule 7 (without copying quiz text) and its primary source.
+2. ~~Record the disputed quiz pair of capsule 7~~ — done 2026-12-21, see the entry below.
 3. Test whether `player.php?id=<cmid>` opens a capsule directly; simplify the workaround if so
    (then update the `moodle-scorm-capsule` skill by brief to an agents-skills session).
 4. Optional: tell Ynov about the wrong quiz key and the missing "Entrer" button (draft not written).
@@ -54,3 +54,33 @@ Open (nothing is blocked; the owner paused all Ynov work on the weekend of 2026-
 - The Moodle session had expired (redirect to `sso.ynov.com`); the owner logged in again by hand.
 
 Still open: follow-ups 2 to 6 of the 2026-12-18 entry.
+
+## 2026-12-21 — Disputed quiz answer key of capsule 7
+
+Follow-up 2 of the 2026-12-18 entry is done. Capsule 7 ("La microéconomie comme levier de
+changement", cmid 466155) has a matching quiz whose answer key is **shifted by one** against the
+factually correct pairs. No quiz text is copied: the labels below are short names only.
+
+| Company | Factually correct practice | Practice the quiz key expects |
+|---|---|---|
+| Grameen Bank | Microcredit | Encourages buying less |
+| Interface | Mission Zero | Tyres sold per kilometre |
+| Michelin | Tyres sold per kilometre | Microcredit |
+| Patagonia | Encourages buying less | Mission Zero |
+
+- Playing the correct pairs is marked wrong; the module still completes at 100 %.
+- Not fixable on the learner side; Ynov must correct the key (follow-up 4).
+
+Sources for the "factually correct" column (searched 2026-12-21; read as search results, pages not
+opened in full):
+
+| Pair | Source | Trust |
+|---|---|---|
+| Grameen Bank, microcredit | Nobel Prize 2006 facts, https://www.nobelprize.org/prizes/peace/2006/grameen/facts/ | primary, independent |
+| Interface, Mission Zero | https://www.interface.com/US/en-US/sustainability/our-history.html | primary, self-reported by the company |
+| Michelin, tyres sold per kilometre | Michelin Performance and Responsibility report 2008, http://ebooks.michelin.com/corporate/Rapport-Performance-et-responsabilite-MICHELIN-2008/index.html | weak: historical only; no current page found (the current offer is Connected Fleet) |
+| Patagonia, encourages buying less | "Don't Buy This Jacket" advertisement, https://www.patagonia.com/stories/planet/activism/dont-buy-this-jacket-black-friday-and-the-new-york-times/story-18615.html (New York Times, 2011-11-25) | primary, self-reported by the company |
+
+Weakest link: Michelin. Before quoting the pair to Ynov, check the current Michelin position.
+
+Still open: follow-ups 3 to 6 of the 2026-12-18 entry.

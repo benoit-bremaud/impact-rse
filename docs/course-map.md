@@ -21,8 +21,9 @@ Lien d'une capsule : `https://moodle.learn.ynov.com/mod/scorm/view.php?id=<cmid>
 
 ## Anomalies connues
 
-- Capsule 7 : une réponse du quiz d'association jugée factuellement correcte est marquée fausse
-  (paire et source à documenter).
+- Capsule 7 : la clé du quiz d'association est décalée d'un cran par rapport aux paires
+  factuellement correctes (Grameen Bank, Interface, Michelin, Patagonia) ; paires et sources dans
+  `PROJECT_LOG.md` (entrée 2026-12-21).
 - Bouton « Entrer » absent sur certaines pages de vue : contournement dans `PROJECT_LOG.md`
   (entrée 2026-12-10).
 
